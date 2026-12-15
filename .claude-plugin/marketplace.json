@@ -1,0 +1,12 @@
+{
+  "name": "fiore-usage-saver",
+  "owner": { "name": "Banjax27" },
+  "metadata": { "description": "Fiore Usage Saver Claude Code plugin marketplace.", "version": "1.0.0" },
+  "plugins": [{
+    "name": "fiore-usage-saver",
+    "source": { "source": "github", "repo": "Banjax27/fiore-usage-saver" },
+    "description": "Practical Claude Code usage habits for focused, efficient sessions.",
+    "version": "1.0.0",
+    "license": "MIT"
+  }]
+}
