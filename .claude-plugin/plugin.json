@@ -1,0 +1,8 @@
+{
+  "name": "fiore-usage-saver",
+  "version": "1.0.0",
+  "description": "Practical Claude Code usage habits for focused, efficient sessions.",
+  "author": { "name": "Banjax27" },
+  "license": "MIT",
+  "keywords": ["usage", "efficiency", "tokens", "workflow", "productivity"]
+}
